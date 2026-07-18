@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Menu Website</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" 
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a href="#" class="navbar-brand">Spice Garden</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#menu" class="nav-link">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#reservation" class="nav-link">Reservation</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="py-5">
+            <div class="container">
+                <div class="row align-items-center g-4">
+                    <div class="col-md-6">
+                        <h1 class="display-4 fw-bold">Spice Garden</h1>
+                        <p class="lead text-muted mb-4">All You Need Is Here!</p>
+                        <a href="#menu" class="btn btn-outline-dark">View Menu</a>
+                    </div>
+                    <div class="col-md-6">
+                        <img src="./assets/images/food.jpeg" alt="Food Image" class="img-fluid rounded shadow-sm">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu" class="py-5 bg-light">
+            <div class="container">
+                <h2 class="text-center fw-bold mb-5">Our Menu</h2>
+
+                <ul class="nav nav-tabs justify-content-center mb-4" id="menuTabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#starters" type="button">
+                            Starters
+                        </button>
+                    </li>
+
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#mainCourse" type="button">
+                            Main Course
+                        </button>
+                    </li>
+
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#desserts" type="button">
+                            Desserts
+                        </button>
+                    </li>
+
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#drinks" type="button">
+                            Drinks
+                        </button>
+                    </li>
+                </ul>
+
+                <div class="tab-content">
+
+                    <div class="tab-pane fade show active" id="starters">
+
+                        <div class="row g-4">
+                            <div class="col-lg-3 col-sm-6">
+                                <div class="card h-100">
+                                    <div class="card-body text-center d-flex flex-column">
+                                        <img src="./assets/images/paneer-tikka-st.jpg" alt="paneer tikka" class="img-fluid rounded menu-card-img">
+                                        <h4 class="card-title fw-bold mt-2">Paneer Tikka</h4>
+                                        <p class="card-text text-muted mb-0">
+                                            This North Indian tikka variety consists of a combination 
+                                            of marinated paneer cheese and vegetables that are cooked 
+                                            in a tandoor - a traditional Indian oven. 
+                                        </p>
+                                        <div class="mt-auto pt-3">
+                                            <h5 class="fw-bold mt-3">Price: 249.00 INR</h5>
+                                            <button class="btn btn-outline-primary" type="button">Order Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-sm-6">
+                                <div class="card h-100">
+                                    <div class="card-body text-center d-flex flex-column">
+                                        <img src="./assets/images/dahi-vada-st.jpg" alt="dahi vada" class="img-fluid rounded menu-card-img">
+                                        <h4 class="card-title fw-bold mt-2">Dahi Vada</h4>
+                                        <p class="card-text text-muted mb-0">
+                                            Dahi vada is a popular Indian snack that can also be served 
+                                            either as a main dish or as an accompaniment to vegetable or 
+                                            meat dishes. 
+                                        </p>
+                                        <div class="mt-auto pt-3">
+                                            <h5 class="fw-bold mt-3">Price: 99.00 INR</h5>
+                                            <button class="btn btn-outline-primary" type="button">Order Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-sm-6">
+                                <div class="card h-100">
+                                    <div class="card-body text-center d-flex flex-column">
+                                        <img src="./assets/images/chilli-paneer-st.jpg" alt="chilli paneer" class="img-fluid rounded menu-card-img">
+                                        <h4 class="card-title fw-bold mt-2">Chilli Paneer</h4>
+                                        <p class="card-text text-muted mb-0">
+                                            Chilli paneer is a traditional Indo-Chinese dish that's served as 
+                                            an appetizer. The dish consists of paneer cheese that's cut into 
+                                            cubes, fried, sour, and spicy sauce. 
+                                        </p>
+                                        <div class="mt-auto pt-3">
+                                            <h5 class="fw-bold mt-3">Price: 249.00 INR</h5>
+                                            <button class="btn btn-outline-primary" type="button">Order Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-sm-6">
+                                <div class="card h-100">
+                                    <div class="card-body text-center d-flex flex-column">
+                                        <img src="./assets/images/gobi-manchurian-st.jpg" alt="gobi manchurian" class="img-fluid rounded menu-card-img">
+                                        <h4 class="card-title fw-bold mt-2">Gobi Manchurian</h4>
+                                        <p class="card-text text-muted mb-0">
+                                              Gobi manchurian is a traditional Indo-Chinese dish consisting of fried cauliflower
+                                              that's tossed in a sweet and spicy sauce. There are two versions of the
+                                              dish - dry and in gravy. 
+                                        </p>
+                                        <div class="mt-auto pt-3">
+                                            <h5 class="fw-bold mt-3">Price: 199.00 INR</h5>
+                                            <button class="btn btn-outline-primary" type="button">Order Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row g-4 mt-3">
+                            <div class="col-lg-3 col-sm-6">
+                                <div class="card h-100">
+                                    <div class="card-body text-center d-flex flex-column">
+                                        <img src="./assets/images/masala-omelet-st.jpg" alt="masala omelet" class="img-fluid rounded menu-card-img">
+                                        <h4 class="card-title fw-bold mt-2">Masala Omelet</h4>
+                                        <p class="card-text text-muted mb-0">
+                                            Indian masala omelet is a traditional egg-based dish originating from South India. 
+                                            This spicy omelet is traditionally served for breakfast and it's recommended to eat it with bread.
+                                        </p>
+                                        <div class="mt-auto pt-3">
+                                            <h5 class="fw-bold mt-3">Price: 199.00 INR</h5>
+                                            <button class="btn btn-outline-primary" type="button">Order Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-sm-6">
+                                <div class="card h-100">
+                                    <div class="card-body text-center d-flex flex-column">
+                                        <img src="./assets/images/boti-kebab-st.jpg" alt="boti kebab" class="img-fluid rounded menu-card-img">
+                                        <h4 class="card-title fw-bold mt-2">Boti Kebab</h4>
+                                        <p class="card-text text-muted mb-0">
+                                            These kebabs are typically enjoyed as a snack or an appetizer 
+                                            and are usually accompanied by raw onions, lemon wedges, various 
+                                            chutneys, or Indian bread on the side. 
+                                        </p>
+                                        <div class="mt-auto pt-3">
+                                            <h5 class="fw-bold mt-3">Price: 299.00 INR</h5>
+                                            <button class="btn btn-outline-primary" type="button">Order Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-sm-6">
+                                <div class="card h-100">
+                                    <div class="card-body text-center d-flex flex-column">
+                                        <img src="./assets/images/shami-kebab-st.jpg" alt="shami kebab" class="img-fluid rounded menu-card-img">
+                                        <h4 class="card-title fw-bold mt-2">Shami Kebab</h4>
+                                        <p class="card-text text-muted mb-0">
+                                            These kebabs are commonly enjoyed in India, Afghanistan, 
+                                            and make for an excellent snack and appetizer.
+                                        </p>
+                                        <div class="mt-auto pt-3">
+                                            <h5 class="fw-bold mt-3">Price: 299.00 INR</h5>
+                                            <button class="btn btn-outline-primary" type="button">Order Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-sm-6">
+                                <div class="card h-100">
+                                    <div class="card-body text-center d-flex flex-column">
+                                        <img src="./assets/images/chicken-65-st.jpg" alt="chicken 65" class="img-fluid rounded menu-card-img">
+                                        <h4 class="card-title fw-bold mt-2">Chicken 65</h4>
+                                        <p class="card-text text-muted mb-0">
+                                            Chicken 65 is a classic poultry dish with origins in Chennai, India. 
+                                            It consists of deep-fried chicken that is marinated in ginger, lemon, 
+                                            red chiles, and a variety of other spices. 
+                                        </p>
+                                        <div class="mt-auto pt-3">
+                                            <h5 class="fw-bold mt-3">Price: 349.00 INR</h5>
+                                            <button class="btn btn-outline-primary" type="button">Order Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="tab-pane fade" id="mainCourse">
+
+                        <div class="row g-4">
+                            <div class="col-lg-3 col-sm-6">
+                                <div class="card h-100">
+                                    <div class="card-body text-center d-flex flex-column">
+                                        <img src="./assets/images/shahi-paneer-mc.jpg" alt="shahi-paneer" class="img-fluid rounded menu-card-img">
+                                        <h4 class="card-title fw-bold mt-2">Shahi Paneer</h4>
+                                        <p class="card-text text-muted mb-0">
+                                            Originating from India's Moghul cuisine, shahi paneer is a cheese curry that 
+                                            is prepared with paneer cheese, onions, cashews, and a rich, spicy tomato-cream sauce.
+                                        </p>
+                                        <div class="mt-auto pt-3">
+                                            <h5 class="fw-bold mt-3">Price: 349.00 INR</h5>
+                                            <button class="btn btn-outline-primary" type="button">Order Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-sm-6">
+                                <div class="card h-100">
+                                    <div class="card-body text-center d-flex flex-column">
+                                        <img src="./assets/images/malai-kofta-mc.jpg" alt="malai-kofta" class="img-fluid rounded menu-card-img">
+                                        <h4 class="card-title fw-bold mt-2">Malai Kofta</h4>
+                                        <p class="card-text text-muted mb-0">
+                                            Malai kofta is a traditional North Indian dish consisting of fried potato and paneer 
+                                            balls in a creamy sauce. The dish is commonly served at festivals, celebrations, 
+                                            and weddings due to its rich texture and flavors.
+                                        </p>
+                                        <div class="mt-auto pt-3">
+                                            <h5 class="fw-bold mt-3">Price: 399.00 INR</h5>
+                                            <button class="btn btn-outline-primary" type="button">Order Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-sm-6">
+                                <div class="card h-100">
+                                    <div class="card-body text-center d-flex flex-column">
+                                        <img src="./assets/images/masala-dosa-mc.jpg" alt="masala-dosa" class="img-fluid rounded menu-card-img">
+                                        <h4 class="card-title fw-bold mt-2">Masala Dosa</h4>
+                                        <p class="card-text text-muted mb-0">
+                                            Masala dosa is popular in the country, made from a batter 
+                                            of soaked rice and lentils that is baked into a thin pancake and 
+                                            usually stuffed with potatoes, onions, and mustard seeds.
+                                        </p>
+                                        <div class="mt-auto pt-3">
+                                            <h5 class="fw-bold mt-3">Price: 249.00 INR</h5>
+                                            <button class="btn btn-outline-primary" type="button">Order Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-sm-6">
+                                <div class="card h-100">
+                                    <div class="card-body text-center d-flex flex-column">
+                                        <img src="./assets/images/chole-bhature-mc.jpg" alt="chole-bhature" class="img-fluid rounded menu-card-img">
+                                        <h4 class="card-title fw-bold mt-2">Chole Bhature</h4>
+                                        <p class="card-text text-muted mb-0">
+                                            At its core, chole bhature is a combination of two dishes: chole - a spicy chickpea curry, 
+                                            and bhature - a type of fried bread made with maida flour.
+                                        </p>
+                                        <div class="mt-auto pt-3">
+                                            <h5 class="fw-bold mt-3">Price: 199.00 INR</h5>
+                                            <button class="btn btn-outline-primary" type="button">Order Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row g-4 mt-3">
+                            <div class="col-lg-3 col-sm-6">
+                                <div class="card h-100">
+                                    <div class="card-body text-center d-flex flex-column">
+                                        <img src="./assets/images/dal-tadka-mc.jpg" alt="dal-tadka" class="img-fluid rounded menu-card-img">
+                                        <h4 class="card-title fw-bold mt-2">Dal Tadka</h4>
+                                        <p class="card-text text-muted mb-0">
+                                            Dal tadka or tadkewali dal is a traditional legume-based dish 
+                                            originating from the northern parts of India. Served hot with 
+                                            jeera rice and roti on the side.
+                                        </p>
+                                        <div class="mt-auto pt-3">
+                                            <h5 class="fw-bold mt-3">Price: 249.00 INR</h5>
+                                            <button class="btn btn-outline-primary" type="button">Order Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-sm-6">
+                                <div class="card h-100">
+                                    <div class="card-body text-center d-flex flex-column">
+                                        <img src="./assets/images/dal-makhani-mc.jpg" alt="dal-makhani" class="img-fluid rounded menu-card-img">
+                                        <h4 class="card-title fw-bold mt-2">Dal Makhani</h4>
+                                        <p class="card-text text-muted mb-0">
+                                            Although it originated in Punjab, dal makhani has become one of the most popular Indian 
+                                            lentil dishes, both in the country and outside of its borders.
+                                        </p>
+                                        <div class="mt-auto pt-3">
+                                            <h5 class="fw-bold mt-3">Price: 299.00 INR</h5>
+                                            <button class="btn btn-outline-primary" type="button">Order Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-sm-6">
+                                <div class="card h-100">
+                                    <div class="card-body text-center d-flex flex-column">
+                                        <img src="./assets/images/kadai-paneer-mc.jpg" alt="kadai-paneer" class="img-fluid rounded menu-card-img">
+                                        <h4 class="card-title fw-bold mt-2">Kadai Paneer</h4>
+                                        <p class="card-text text-muted mb-0">
+                                            Kadai paneer is a traditional dish that's cooked in a unique wok called kadai, 
+                                            hence the name. The dish is made by cooking paneer cheese and bell peppers with 
+                                            freshly ground spices called kadai masala.
+                                        </p>
+                                        <div class="mt-auto pt-3">
+                                            <h5 class="fw-bold mt-3">Price: 299.00 INR</h5>
+                                            <button class="btn btn-outline-primary" type="button">Order Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-sm-6">
+                                <div class="card h-100">
+                                    <div class="card-body text-center d-flex flex-column">
+                                        <img src="./assets/images/palak-paneer-mc.jpg" alt="palak-paneer" class="img-fluid rounded menu-card-img">
+                                        <h4 class="card-title fw-bold mt-2">Palak Paneer</h4>
+                                        <p class="card-text text-muted mb-0">
+                                            Palak paneer is a popular Indian vegetarian dish made with paneer cheese in a rich, 
+                                            thick sauce consisting of puréed spinach mixed with tomatoes, garam masala, garlic, 
+                                            and numerous spices.
+                                        </p>
+                                        <div class="mt-auto pt-3">
+                                            <h5 class="fw-bold mt-3">Price: 249.00 INR</h5>
+                                            <button class="btn btn-outline-primary" type="button">Order Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row g-4 mt-3">
+                            <div class="col-lg-3 col-sm-6">
+                                <div class="card h-100">
+                                    <div class="card-body text-center d-flex flex-column">
+                                        <img src="./assets/images/tandoori-chicken-mc.jpg" alt="tandoori-chicken" class="img-fluid rounded menu-card-img">
+                                        <h4 class="card-title fw-bold mt-2">Tandoori Chicken</h4>
+                                        <p class="card-text text-muted mb-0">
+                                            Tandoori chicken or tandoori murgh is one of the most popular 
+                                            dishes in Indian cuisine, its name derived from the Persian 
+                                            word tannur, meaning fire.
+                                        </p>
+                                        <div class="mt-auto pt-3">
+                                            <h5 class="fw-bold mt-3">Price: 399.00 INR</h5>
+                                            <button class="btn btn-outline-primary" type="button">Order Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-sm-6">
+                                <div class="card h-100">
+                                    <div class="card-body text-center d-flex flex-column"> 
+                                        <img src="./assets/images/chicken-tikka-masala-mc.jpg" alt="chicken-tikka-masala" class="img-fluid rounded menu-card-img">
+                                        <h4 class="card-title fw-bold mt-2">Chicken Tikka Masala</h4>
+                                        <p class="card-text text-muted mb-0">
+                                            Chicken tikka masala is a British dish influeneced by Indian cuisine, 
+                                            consisting of marinated, tandoor-cooked chicken pieces that are 
+                                            served in a spiced tomato-cream sauce.
+                                        </p>
+                                        <div class="mt-auto pt-3">
+                                            <h5 class="fw-bold mt-3">Price: 349.00 INR</h5>
+                                            <button class="btn btn-outline-primary" type="button">Order Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-sm-6">
+                                <div class="card h-100">
+                                    <div class="card-body text-center d-flex flex-column">
+                                        <img src="./assets/images/butter-chicken-mc.jpg" alt="butter-chicken" class="img-fluid rounded menu-card-img">
+                                        <h4 class="card-title fw-bold mt-2">Butter Chicken</h4>
+                                        <p class="card-text text-muted mb-0">
+                                            Probably the best known of all Indian dishes, murgh makhani, 
+                                            internationally referred to as butter chicken, is a staple 
+                                            dish at most Indian restaurants.
+                                        </p>
+                                        <div class="mt-auto pt-3">
+                                            <h5 class="fw-bold mt-3">Price: 399.00 INR</h5>
+                                            <button class="btn btn-outline-primary" type="button">Order Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-sm-6">
+                                <div class="card h-100">
+                                    <div class="card-body text-center d-flex flex-column">
+                                        <img src="./assets/images/hyderabadi-biryani-mc.jpg" alt="hyderabadi-biryani" class="img-fluid rounded menu-card-img">
+                                        <h4 class="card-title fw-bold mt-2">Hyderabadi Biryani</h4>
+                                        <p class="card-text text-muted mb-0">
+                                            Hyderabadi biryani is a South Indian dish consisting of basmati rice, 
+                                            goat, mutton, or chicken meat, lemon, yogurt, onions, and saffron.
+                                        </p>
+                                        <div class="mt-auto pt-3">
+                                            <h5 class="fw-bold mt-3">Price: 349.00 INR</h5>
+                                            <button class="btn btn-outline-primary" type="button">Order Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="tab-pane fade" id="desserts">
+
+                        <div class="row g-4">
+                            <div class="col-lg-3 col-sm-6">
+                                <div class="card h-100">
+                                    <div class="card-body text-center d-flex flex-column">
+                                        <img src="./assets/images/chocolate-souffle-dt.jpg" alt="chocolate-souffle" class="img-fluid rounded menu-card-img">
+                                        <h4 class="card-title fw-bold mt-2">Chocolate souffle</h4>
+                                        <p class="card-text text-muted mb-0">
+                                            Chocolate soufflé is an exquisite French dessert that combines 
+                                            dark chocolate with a creamy egg yolk base and fluffy egg whites.
+                                        </p>
+                                        <div class="mt-auto pt-3">
+                                            <h5 class="fw-bold mt-3">Price: 249.00 INR</h5>
+                                            <button class="btn btn-outline-primary" type="button">Order Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-sm-6">
+                                <div class="card h-100">
+                                    <div class="card-body text-center d-flex flex-column">
+                                        <img src="./assets/images/sernik-dt.jpg" alt="sernik" class="img-fluid rounded menu-card-img">
+                                        <h4 class="card-title fw-bold mt-2">Sernik</h4>
+                                        <p class="card-text text-muted mb-0">
+                                            Sernik is a cheesecake from Poland, stemming from old Christian and Jewish traditions. 
+                                            It is made with eggs, sugar, and twaróg - a type of curd cheese.
+                                        </p>
+                                        <div class="mt-auto pt-3">
+                                            <h5 class="fw-bold mt-3">Price: 299.00 INR</h5>
+                                            <button class="btn btn-outline-primary" type="button">Order Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-sm-6">
+                                <div class="card h-100">
+                                    <div class="card-body text-center d-flex flex-column">
+                                        <img src="./assets/images/kulfi-dt.jpg" alt="kulfi" class="img-fluid rounded menu-card-img">
+                                        <h4 class="card-title fw-bold mt-2">Kulfi</h4>
+                                        <p class="card-text text-muted mb-0">
+                                            Kulfi is a traditional ice cream made with slowly simmered whole milk. Although the 
+                                            long-simmering process results in a loss of volume, it makes up for it with a delicious, 
+                                            nutty, caramelized flavor.
+                                        </p>
+                                        <div class="mt-auto pt-3">
+                                            <h5 class="fw-bold mt-3">Price: 99.00 INR</h5>
+                                            <button class="btn btn-outline-primary" type="button">Order Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-sm-6">
+                                <div class="card h-100">
+                                    <div class="card-body text-center d-flex flex-column">
+                                        <img src="./assets/images/brownie-sundae-dt.jpg" alt="brownie-sundae" class="img-fluid rounded menu-card-img">
+                                        <h4 class="card-title fw-bold mt-2">Brownie Sundae</h4>
+                                        <p class="card-text text-muted mb-0">
+                                            As the name suggests, brownie sundae is a type of ice cream sundae with added brownies.
+                                            Squares or pieces of rich, warm, and moist brownies are typically layered 
+                                            with a few scoops of ice cream on top.
+                                        </p>
+                                        <div class="mt-auto pt-3">
+                                            <h5 class="fw-bold mt-3">Price: 199.00 INR</h5>
+                                            <button class="btn btn-outline-primary" type="button">Order Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="tab-pane fade" id="drinks">
+
+                        <div class="row g-4">
+                            <div class="col-lg-3 col-sm-6">
+                                <div class="card h-100">
+                                    <div class="card-body text-center d-flex flex-column">
+                                        <img src="./assets/images/mango-lassi-dk.jpg" alt="mango-lassi" class="img-fluid rounded menu-card-img">
+                                        <h4 class="card-title fw-bold mt-2">Mango Lassi</h4>
+                                        <p class="card-text text-muted mb-0">
+                                            Mango lassi is one of the most popular lassi varieties, consisting of dahi 
+                                            and fresh mango. It commonly includes cardamom, water, and sugar. 
+                                        </p>
+                                        <div class="mt-auto pt-3">
+                                            <h5 class="fw-bold mt-3">Price: 149.00 INR</h5>
+                                            <button class="btn btn-outline-primary" type="button">Order Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-sm-6">
+                                <div class="card h-100">
+                                    <div class="card-body text-center d-flex flex-column">
+                                        <img src="./assets/images/espresso-freddo-dk.jpg" alt="espresso-freddo" class="img-fluid rounded menu-card-img">
+                                        <h4 class="card-title fw-bold mt-2">Espresso Freddo</h4>
+                                        <p class="card-text text-muted mb-0">
+                                            Espresso freddo is a simple Greek coffee that combines espresso and ice. 
+                                            Unlike similar ice coffee varieties that merely serve coffee over ice.
+                                        </p>
+                                        <div class="mt-auto pt-3">
+                                            <h5 class="fw-bold mt-3">Price: 299.00 INR</h5>
+                                            <button class="btn btn-outline-primary" type="button">Order Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-sm-6">
+                                <div class="card h-100">
+                                    <div class="card-body text-center d-flex flex-column">
+                                        <img src="./assets/images/mojito-dk.jpg" alt="mojito" class="img-fluid rounded menu-card-img">
+                                        <h4 class="card-title fw-bold mt-2">Mojito</h4>
+                                        <p class="card-text text-muted mb-0">
+                                            A virgin mojito is a refreshing, alcohol-free mocktail made with just five 
+                                            core ingredients: fresh mint leaves, lime juice, sweetener 
+                                            (sugar or simple syrup), club soda, and ice.
+                                        </p>
+                                        <div class="mt-auto pt-3">
+                                            <h5 class="fw-bold mt-3">Price: 199.00 INR</h5>
+                                            <button class="btn btn-outline-primary" type="button">Order Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-sm-6">
+                                <div class="card h-100">
+                                    <div class="card-body text-center d-flex flex-column">
+                                        <img src="./assets/images/italian-soda-dk.jpg" alt="italian-soda" class="img-fluid rounded menu-card-img">
+                                        <h4 class="card-title fw-bold mt-2">Italian Soda</h4>
+                                        <p class="card-text text-muted mb-0">
+                                            Despite its name, Italian soda is an American soft drink consisting of 
+                                            flavored syrups and soda. The syrups are usually flavored with spices or fruit.
+                                        </p>
+                                        <div class="mt-auto pt-3">
+                                            <h5 class="fw-bold mt-3">Price: 249.00 INR</h5>
+                                            <button class="btn btn-outline-primary" type="button">Order Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section id="about" class="py-4">
+            <div class="container">
+                <h2 class="fw-bold text-center my-5">About Us</h2>
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <img src="./assets/images/food.jpeg" alt="food image" class="img-fluid rounded">
+                    </div>
+                    <div class="col-md-6">
+                        <p class="lead text-muted">"Bold flavors, fresh ingredients, and high energy. 
+                            <b>Spice Garden</b> brings an authentic taste of multi-cuisine to the streets of Gujarat. 
+                            Known for our signature Shahi Paneer, we are all about vibrant, 
+                            flavor-forward dishes in a lively, modern industrial setting. 
+                            Grab a seat at our bar, order a craft cocktail, and dive in."</p>
+
+                        <p class="lead text-muted">
+                            For over 22 years, Spice Garden has been a beloved 
+                            cornerstone of the our community. We are a family-owned 
+                            and operated establishment dedicated to serving authentic multi-cuisine 
+                            using cherished family recipes handed down through generations. 
+                            Our vibe is warm, inviting, and perfect for relaxed gatherings. 
+                            We believe that great food brings people together, and we can't wait to welcome you to our table.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="reservation" class="py-4 bg-light">
+            <div class="container">
+                <h2 class="fw-bold text-center my-5">Reservation Form</h2>
+                <div class="row justify-content-center">
+                    <div class="col-md-6">
+                        <div class="card p-4 shadow-sm mb-5">
+                            <form>
+                                <div class="mb-3">
+                                    <label for="name" class="form-label">Name</label>
+                                    <input type="text" id="name" class="form-control" placeholder="Enter your name" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="mobile" class="form-label">Mobile No.</label>
+                                    <input type="tel" pattern="[0-9]{10}" id="mobile" class="form-control" placeholder="Enter your mobile number" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">Email</label>
+                                    <input type="email" id="email" class="form-control" placeholder="Enter your email">
+                                </div>
+                                <div class="mb-3">
+                                    <div class="row g-3">
+                                        <div class="col-md-4">
+                                            <label for="date" class="form-label">Date</label>
+                                            <input type="date" id="date" class="form-control" required>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <label for="time" class="form-label">Time</label>
+                                            <input type="time" id="time" class="form-control" required>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <label for="guests" class="form-label">Guests</label>
+                                            <input type="number" id="guests" class="form-control" required>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="mb-0 p-3 text-center">
+                                    <button type="submit" class="btn  btn-outline-primary w-100">Book Now</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-center text-white p-3">
+        <p class="mb-0">Copyright 2026 Mahipat. All rights reserved.</p>
+    </footer>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" 
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

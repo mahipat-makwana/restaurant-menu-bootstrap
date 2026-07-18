@@ -1,0 +1,43 @@
+body{
+    padding-top: 56px;
+}
+
+.navbar{
+    background-color: #2f1b12 !important;
+}
+
+.navbar-brand,
+.nav-link{
+    color: #fff !important;
+}
+
+.nav-link:hover{
+    color: #f4b860 !important;
+}
+
+.menu-card-img{
+    height: 180px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.btn-outline-primary {
+    border-color: #b85c38;
+    color: #b85c38;
+}
+
+.btn-outline-primary:hover {
+    background-color: #b85c38;
+    border-color: #b85c38;
+    color: #fff;
+}
+
+.nav-tabs .nav-link {
+    color: #2f1b12 !important;
+}
+
+.nav-tabs .nav-link.active {
+    background-color: #b85c38;
+    color: #fff !important;
+    border-color: #b85c38;
+}
